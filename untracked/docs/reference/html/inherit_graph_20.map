@@ -1,0 +1,15 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="/usr/share/doc/glibmm-2.68/reference/glibmm-2.68.tag$classGlib_1_1ValueBase.html" title=" " alt="" coords="5,141,129,166"/>
+<area shape="rect" id="Node000001" href="/usr/share/doc/glibmm-2.68/reference/glibmm-2.68.tag$classGlib_1_1ValueBase__Boxed.html" title=" " alt="" coords="177,141,348,166"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="143,151,177,151,177,156,143,156"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1Value_3_01Glib_1_1RefPtr_3_01Gdk_1_1ColorState_01_4_01_4.html" title=" " alt="" coords="415,5,624,45"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="286,130,334,91,395,55,425,43,427,48,397,60,337,96,290,134"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1Value_3_01Glib_1_1RefPtr_3_01Gdk_1_1ContentFormats_01_4_01_4.html" title=" " alt="" coords="397,69,642,109"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="327,135,438,107,439,112,329,140"/>
+<area shape="rect" id="Node000004" href="$classGlib_1_1Value_3_01Glib_1_1RefPtr_3_01Gdk_1_1DmabufFormats_01_4_01_4.html" title=" " alt="" coords="396,133,643,173"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="362,151,396,151,396,156,362,156"/>
+<area shape="rect" id="Node000005" href="$classGlib_1_1Value_3_01Glib_1_1RefPtr_3_01Gtk_1_1RecentInfo_01_4_01_4.html" title=" " alt="" coords="415,197,623,237"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="329,167,439,195,438,200,327,172"/>
+<area shape="rect" id="Node000006" href="$classGlib_1_1Value_3_1_1Cairo_1_1RefPtr_3_01T_01_4_00_01typename_01std_1_1enable__if_3_01std_1_13bba8fb3dca154a8f85bdfb84c622b44.html" title="Specialization of Glib::Value&lt;&gt; for Cairo::RefPtr&lt;Cairo::Region&gt; and Cairo::RefPtr&lt;Cairo::Surface&gt;." alt="" coords="424,262,615,375"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="292,172,397,247,425,264,422,269,395,252,289,176"/>
+</map>

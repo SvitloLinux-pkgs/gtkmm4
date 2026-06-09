@@ -1,0 +1,7 @@
+<map id="Glib::Value&lt;::Cairo::RefPtr&lt; T &gt;, typename std::enable_if&lt; std::is_base_of&lt;::Cairo::Region, T &gt;::value||std::is_base_of&lt;::Cairo::Surface, T &gt;::value &gt;::type &gt;" name="Glib::Value&lt;::Cairo::RefPtr&lt; T &gt;, typename std::enable_if&lt; std::is_base_of&lt;::Cairo::Region, T &gt;::value||std::is_base_of&lt;::Cairo::Surface, T &gt;::value &gt;::type &gt;">
+<area shape="rect" id="Node000001" title="Specialization of Glib::Value&lt;&gt; for Cairo::RefPtr&lt;Cairo::Region&gt; and Cairo::RefPtr&lt;Cairo::Surface&gt;." alt="" coords="5,152,196,265"/>
+<area shape="rect" id="Node000002" href="/usr/share/doc/glibmm-2.68/reference/glibmm-2.68.tag$classGlib_1_1ValueBase__Boxed.html" title=" " alt="" coords="15,79,186,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="103,118,103,152,98,152,98,118"/>
+<area shape="rect" id="Node000003" href="/usr/share/doc/glibmm-2.68/reference/glibmm-2.68.tag$classGlib_1_1ValueBase.html" title=" " alt="" coords="39,5,163,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="103,44,103,79,98,79,98,44"/>
+</map>

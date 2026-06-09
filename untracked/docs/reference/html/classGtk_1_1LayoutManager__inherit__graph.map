@@ -1,0 +1,21 @@
+<map id="Gtk::LayoutManager" name="Gtk::LayoutManager">
+<area shape="rect" id="Node000001" title="Base class for layout manager." alt="" coords="660,104,815,129"/>
+<area shape="rect" id="Node000006" href="$classGtk_1_1BinLayout.html" title="A layout manager for bin&#45;like widgets." alt="" coords="885,5,1004,31"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="767,94,810,66,862,40,892,28,894,33,864,44,813,71,770,98"/>
+<area shape="rect" id="Node000007" href="$classGtk_1_1BoxLayout.html" title="Layout manager for placing all children in a single row or column." alt="" coords="883,55,1006,80"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="804,98,890,77,891,83,805,103"/>
+<area shape="rect" id="Node000008" href="$classGtk_1_1CenterLayout.html" title="A centering layout." alt="" coords="875,104,1015,129"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="828,114,874,114,874,119,828,119"/>
+<area shape="rect" id="Node000009" href="$classGtk_1_1ConstraintLayout.html" title="A layout manager using constraints." alt="" coords="863,153,1027,179"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="805,130,891,151,890,156,804,135"/>
+<area shape="rect" id="Node000010" href="$classGtk_1_1GridLayout.html" title="Layout manager for grid&#45;like widgets." alt="" coords="883,203,1007,228"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="770,135,813,163,864,189,894,200,892,205,862,194,810,167,767,140"/>
+<area shape="rect" id="Node000002" href="/usr/share/doc/glibmm-2.68/reference/glibmm-2.68.tag$classGlib_1_1Object.html" title=" " alt="" coords="513,104,612,129"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="626,114,660,114,660,119,626,119"/>
+<area shape="rect" id="Node000003" href="/usr/share/doc/glibmm-2.68/reference/glibmm-2.68.tag$classGlib_1_1ObjectBase.html" title=" " alt="" coords="335,104,465,129"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="479,114,513,114,513,119,479,119"/>
+<area shape="rect" id="Node000004" href="/usr/share/doc/libsigc++-3.0/reference/libsigc++-3.0.tag$structsigc_1_1trackable.html" title=" " alt="" coords="171,104,287,129"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="301,114,335,114,335,119,301,119"/>
+<area shape="rect" id="Node000005" href="/usr/share/doc/libsigc++-3.0/reference/libsigc++-3.0.tag$structsigc_1_1notifiable.html" title=" " alt="" coords="5,104,123,129"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="137,114,170,114,170,119,137,119"/>
+</map>
